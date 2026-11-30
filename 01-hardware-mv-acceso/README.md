@@ -1,12 +1,14 @@
- Ubuntu-server
-     - 01.hadware.MV-Acceso
-          -README.md
-    - 02-OS-kernel
-         -README.md
-    - 03-red-firewal
-        -README.md
-   -04-servicios-procesoss
-        -README.md
-  -05 aplicacion-datos-respaldo
-       -README.md
-README..md
+# 01 - Hardware / Máquina Virtual y Acceso
+
+## Objetivo de la capa
+Entender los recursos físicos/virtuales de tu servidor (CPU, RAM, disco, red) y dominar **cómo entrar de forma segura**, gestionar usuarios/privilegios y auditar quién se conecta.
+
+---
+
+## 1. Recursos de la Máquina Virtual (Hardware base)
+Antes de instalar servicios, verifica qué "fierros" tiene asignados tu VM:
+
+* **CPU y tiempo encendido:**
+  ```bash
+  uptime
+  lscpu | head -n 15
