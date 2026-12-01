@@ -141,9 +141,11 @@ En Linux, cada archivo o carpeta tiene permisos de lectura (`r`), escritura (`w`
 - **Cambiar permisos (`chmod`):**
   Crear un archivo de prueba con `sudo`:
   ```bash
-  sudo touch archivo.txt
+  sudo touch test.txt
   ```
-  ![Captura de permisos](./images/stat.png)
+  Ver los permisos que tiene
+  
+  ![Captura de permisos](./images/test.png)
 
   Reasignar sus permisos en modo numérico:
   - `6`: lectura y escritura para el dueño (`u`)
