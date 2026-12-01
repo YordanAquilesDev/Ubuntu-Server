@@ -11,4 +11,7 @@ Antes de instalar servicios, verifica qué "fierros" tiene asignados tu VM:
 * **CPU y tiempo encendido:**
   ```bash
   uptime
+Muestra el tiempo encendido del servidor 
+```bash
   lscpu | head -n 15
+ 
