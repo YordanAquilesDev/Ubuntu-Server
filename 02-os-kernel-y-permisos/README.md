@@ -154,7 +154,7 @@ En Linux, cada archivo o carpeta tiene permisos de lectura (`r`), escritura (`w`
   ```bash
   chmod 640 archivo.txt
   ```
-  ![Captura de permisos](./images/stat.png)
+  ![Captura de permisos](./images/chmod.png)
 
   Luego reasignar otros permisos en modo numérico:
   - `7`: lectura, escritura y ejecución para el dueño (`u`)
