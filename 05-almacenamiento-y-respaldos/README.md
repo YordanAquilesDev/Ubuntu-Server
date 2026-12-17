@@ -44,7 +44,7 @@ Cuando agregas un disco virtual nuevo a tu VM, Linux lo detecta como un disposit
   sudo fdisk -l
   sudo fdisk /dev/sdb
   ```
-  *Qué hace:* `sudo fdisk -l` lista los discos y particiones existentes, mientras que `sudo fdisk /dev/sdb` abre el menú interactivo para crear o gestionar particiones en un disco secundario (nunca ejecutes `fdisk` sobre el disco del sistema operativo sin saber qué haces). *(Nota de práctica: si aún no cuentas con un disco secundario agregado en la VM, solo inspecciona sin modificar).*
+  *Qué hace:* `sudo fdisk -l` lista los discos y particiones existentes, mientras que `sudo fdisk /dev/sdb` abre el menú interactivo para crear o gestionar particiones en un disco secundario (nunca ejecutes `fdisk` sobre el disco del sistema operativo sin saber qué haces). *(Nota de práctica: para ejecutar sudo fdisk /dev/sdb necesitas tener un disco físico o virtual adicional conectado —en este caso, en tu máquina virtual—. Al crear las particiones dentro del disco /dev/sdb, el sistema las irá numerando como /dev/sdb1, /dev/sdb2, etc., según el tamaño que asignes a cada una).*
 
   ![Captura de fdisk](./images/fdisk.png)
 
